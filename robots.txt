@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sodapia.vercel.app/sitemap.xml
